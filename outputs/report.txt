@@ -1,0 +1,22 @@
+
+============================================================
+                AIR QUALITY REPORT
+============================================================
+
+Timestamp       : 2026-06-14 03:43:11
+
+AQI             : 322
+Temperature     : 24.7 °C
+Humidity        : 64.3 %
+
+Status          : Hazardous
+Risk Level      : Critical
+Alert           : Emergency
+Color Code      : Red
+
+Recommendation  : Avoid outdoor exposure immediately.
+
+LED Status      : RED
+Buzzer Status   : CONTINUOUS
+
+============================================================
